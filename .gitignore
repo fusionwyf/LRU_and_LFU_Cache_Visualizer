@@ -1,0 +1,35 @@
+# Build outputs
+build/
+out/
+cmake-build-*/
+
+# Visual Studio / VS Code local state
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# Binaries and objects
+*.exe
+*.dll
+*.lib
+*.a
+*.so
+*.dylib
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# OS files
+.DS_Store
+Thumbs.db

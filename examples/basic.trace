@@ -1,0 +1,6 @@
+# Example commands for the future trace runner
+put a 1
+put b 2
+get a
+put c 3
+stats
